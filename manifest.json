@@ -247,6 +247,22 @@
     },
     {
       "marca": "pessoal",
+      "pasta": "pessoal/2026-11-28_ligar-desligar",
+      "titulo": "Ligar desligar",
+      "data": "2026-11-28",
+      "status": "aprovado, Rafael posta pelo celular",
+      "legenda": "Hábito fraco. Rotina confortável. A mesma desculpa de sempre. ⚡\n\nOu você quebra esse ciclo, ou fica exatamente onde está.\n\n#heychamp #disciplina #semachismo",
+      "slides": [
+        "01_disciplina.jpg",
+        "02_desculpas.jpg",
+        "03_constancia.jpg",
+        "04_achismo.jpg",
+        "05_progressao.jpg",
+        "06_distracoes.jpg"
+      ]
+    },
+    {
+      "marca": "pessoal",
       "pasta": "pessoal/2026-11-26_frases",
       "titulo": "5 frases",
       "data": "2026-11-26",
