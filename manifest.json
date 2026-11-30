@@ -19,6 +19,23 @@
     },
     {
       "marca": "heychamp",
+      "pasta": "heychamp/2026-11-30_vai-esperar-o-preco-subir",
+      "titulo": "Vai esperar o preco subir",
+      "data": "2026-11-30",
+      "status": "aprovado",
+      "legenda": "",
+      "slides": [
+        "01_capa.jpg",
+        "02_identificacao.jpg",
+        "03_quebra.jpg",
+        "04_mecanismo.jpg",
+        "05_diferencial.jpg",
+        "06_oferta.jpg",
+        "07_cta.jpg"
+      ]
+    },
+    {
+      "marca": "heychamp",
       "pasta": "heychamp/2026-11-26_ciclo-menstrual-e-treino",
       "titulo": "Ciclo menstrual e treino · 26/11",
       "data": "2026-11-26",
