@@ -19,6 +19,17 @@
     },
     {
       "marca": "heychamp",
+      "pasta": "heychamp/2026-12-04_troca-de-treino",
+      "titulo": "Troca de treino",
+      "data": "2026-12-04",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "01_estatico.png"
+      ]
+    },
+    {
+      "marca": "heychamp",
       "pasta": "heychamp/2026-11-30_vai-esperar-o-preco-subir",
       "titulo": "Vai esperar o preco subir",
       "data": "2026-11-30",
