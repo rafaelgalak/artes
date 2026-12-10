@@ -19,6 +19,23 @@
     },
     {
       "marca": "heychamp",
+      "pasta": "heychamp/2026-12-11_talvez-voce-nao-precise-de-disciplina",
+      "titulo": "Talvez você não precise de mais disciplina",
+      "data": "2026-12-11",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "01_capa.jpg",
+        "02_semana.jpg",
+        "03_culpa.jpg",
+        "04_plano.jpg",
+        "05_perguntas.jpg",
+        "06_constancia.jpg",
+        "07_cta.jpg"
+      ]
+    },
+    {
+      "marca": "heychamp",
       "pasta": "heychamp/2026-12-04_troca-de-treino",
       "titulo": "Troca de treino",
       "data": "2026-12-04",
