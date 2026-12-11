@@ -36,6 +36,24 @@
     },
     {
       "marca": "heychamp",
+      "pasta": "heychamp/2026-12-11_perdeu-um-dia-de-treino",
+      "titulo": "Perdeu um dia de treino e já acha que estragou a semana?",
+      "data": "2026-12-11",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "01_capa.jpg",
+        "02_trabalho.jpg",
+        "03_sofa.jpg",
+        "04_semana.jpg",
+        "05_tabela.jpg",
+        "06_acompanhar.jpg",
+        "07_treino.jpg",
+        "08_cta.jpg"
+      ]
+    },
+    {
+      "marca": "heychamp",
       "pasta": "heychamp/2026-12-04_troca-de-treino",
       "titulo": "Troca de treino",
       "data": "2026-12-04",
