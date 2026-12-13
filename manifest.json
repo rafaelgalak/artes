@@ -312,6 +312,17 @@
     },
     {
       "marca": "pessoal",
+      "pasta": "pessoal/2026-12-13_agenda-cheia-treino-vazio",
+      "titulo": "Agenda cheia, treino vazio",
+      "data": "2026-12-13",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "01_tweet.jpg"
+      ]
+    },
+    {
+      "marca": "pessoal",
       "pasta": "pessoal/2026-11-28_ligar-desligar",
       "titulo": "Ligar desligar",
       "data": "2026-11-28",
