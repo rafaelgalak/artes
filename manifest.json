@@ -312,6 +312,21 @@
     },
     {
       "marca": "pessoal",
+      "pasta": "pessoal/2026-12-19_cansado-de-recomecar",
+      "titulo": "Você não tá cansado de treinar, tá cansado de recomeçar",
+      "data": "2026-12-19",
+      "status": "aprovado",
+      "legenda": "",
+      "slides": [
+        "01_cansado-de-recomecar.jpg",
+        "02_cansado-de-recomecar.jpg",
+        "03_cansado-de-recomecar.jpg",
+        "04_cansado-de-recomecar.jpg",
+        "05_cansado-de-recomecar.jpg"
+      ]
+    },
+    {
+      "marca": "pessoal",
       "pasta": "pessoal/2026-12-13_agenda-cheia-treino-vazio",
       "titulo": "Agenda cheia, treino vazio",
       "data": "2026-12-13",
