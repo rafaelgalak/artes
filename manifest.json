@@ -19,6 +19,20 @@
     },
     {
       "marca": "heychamp",
+      "pasta": "heychamp/2026-12-20_amanha-eu-ligo",
+      "titulo": "Eu ligo amanhã",
+      "data": "2026-12-20",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "01_ligo.jpg",
+        "02_passo.jpg",
+        "03_apareco.jpg",
+        "04_tempo.jpg"
+      ]
+    },
+    {
+      "marca": "heychamp",
       "pasta": "heychamp/2026-12-11_talvez-voce-nao-precise-de-disciplina",
       "titulo": "Talvez você não precise de mais disciplina",
       "data": "2026-12-11",
