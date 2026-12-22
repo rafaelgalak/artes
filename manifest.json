@@ -431,6 +431,64 @@
     },
     {
       "marca": "hype",
+      "pasta": "hype/2026-12-31_ano-novo",
+      "titulo": "Ano novo",
+      "data": "2026-12-31",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "hype-ano-novo.png"
+      ]
+    },
+    {
+      "marca": "hype",
+      "pasta": "hype/2026-12-29_janeiro-familia-pro",
+      "titulo": "Janeiro familia pro",
+      "data": "2026-12-29",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "hype-janeiro-01.png",
+        "hype-janeiro-02.png",
+        "hype-janeiro-03.png",
+        "hype-janeiro-04.png",
+        "hype-janeiro-05.png",
+        "hype-janeiro-06.png",
+        "hype-janeiro-07.png",
+        "hype-janeiro-08.png"
+      ]
+    },
+    {
+      "marca": "hype",
+      "pasta": "hype/2026-12-25_natal",
+      "titulo": "Natal",
+      "data": "2026-12-25",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "hype-natal.png"
+      ]
+    },
+    {
+      "marca": "hype",
+      "pasta": "hype/2026-12-22_direct-marca-pro",
+      "titulo": "Direct marca pro",
+      "data": "2026-12-22",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "hype-direct-01.png",
+        "hype-direct-02.png",
+        "hype-direct-03.png",
+        "hype-direct-04.png",
+        "hype-direct-05.png",
+        "hype-direct-06.png",
+        "hype-direct-07.png",
+        "hype-direct-08.png"
+      ]
+    },
+    {
+      "marca": "hype",
       "pasta": "hype/2026-12-03_5-sinais-insta-pro",
       "titulo": "Seu Instagram não representa seu trabalho? (5 sinais · Insta Pro)",
       "data": "2026-12-03",
