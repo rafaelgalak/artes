@@ -2,6 +2,20 @@
   "carrosseis": [
     {
       "marca": "heychamp",
+      "pasta": "heychamp/mockups-app",
+      "titulo": "Mockups app",
+      "data": "",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "icone-chat.png",
+        "icone-halter.png",
+        "mao-ref-app-9x16.jpg",
+        "story-conhece-hc.jpg"
+      ]
+    },
+    {
+      "marca": "heychamp",
       "pasta": "heychamp/fixado_1",
       "titulo": "Fixado 1 · Como funciona a consultoria HEYCHAMP",
       "data": "",
