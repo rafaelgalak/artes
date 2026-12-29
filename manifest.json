@@ -341,6 +341,17 @@
     },
     {
       "marca": "pessoal",
+      "pasta": "pessoal/2026-12-29_adulto-2h",
+      "titulo": "Tem adulto que não consegue acordar cedo pra treinar",
+      "data": "2026-12-29",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "01_tweet.jpg"
+      ]
+    },
+    {
+      "marca": "pessoal",
       "pasta": "pessoal/2026-12-25_lista-natal",
       "titulo": "Lista de Natal de quem treina e continua igual",
       "data": "2026-12-25",
