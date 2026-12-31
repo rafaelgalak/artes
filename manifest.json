@@ -34,6 +34,34 @@
     },
     {
       "marca": "heychamp",
+      "pasta": "heychamp/2027-01-06_quantas-repeticoes",
+      "titulo": "Parou no 10, ainda dava mais 8",
+      "data": "2027-01-06",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "01_estatico.jpg"
+      ]
+    },
+    {
+      "marca": "heychamp",
+      "pasta": "heychamp/2027-01-05_cardio-ou-musculacao",
+      "titulo": "A esteira mostra as calorias, o halter fica quieto",
+      "data": "2027-01-05",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "01_capa.jpg",
+        "02_estudos.jpg",
+        "03_cardio.jpg",
+        "04_musculo.jpg",
+        "05_os-dois.jpg",
+        "06_na-pratica.jpg",
+        "07_cta.jpg"
+      ]
+    },
+    {
+      "marca": "heychamp",
       "pasta": "heychamp/2027-01-03_falta-so-uma",
       "titulo": "Falta só uma / Amanhã, 19h na academia",
       "data": "2027-01-03",
