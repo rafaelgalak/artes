@@ -34,6 +34,34 @@
     },
     {
       "marca": "heychamp",
+      "pasta": "heychamp/2027-01-02_pochete",
+      "titulo": "Sentou no aparelho, puxou a blusa e escondeu a pochete",
+      "data": "2027-01-02",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "01_capa.jpg",
+        "02_pochete.jpg",
+        "03_abdominal.jpg",
+        "04_carga.jpg",
+        "05_almoco.jpg",
+        "06_cintura.jpg",
+        "07_cta.jpg"
+      ]
+    },
+    {
+      "marca": "heychamp",
+      "pasta": "heychamp/2027-01-01_a-perna-ta-esperando",
+      "titulo": "A perna tá esperando desde o Natal",
+      "data": "2027-01-01",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "01_estatico.jpg"
+      ]
+    },
+    {
+      "marca": "heychamp",
       "pasta": "heychamp/2026-12-20_amanha-eu-ligo",
       "titulo": "Eu ligo amanhã",
       "data": "2026-12-20",
