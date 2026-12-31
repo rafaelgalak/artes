@@ -34,6 +34,17 @@
     },
     {
       "marca": "heychamp",
+      "pasta": "heychamp/2027-01-03_falta-so-uma",
+      "titulo": "Falta só uma / Amanhã, 19h na academia",
+      "data": "2027-01-03",
+      "status": "pronto",
+      "legenda": "",
+      "slides": [
+        "01_estatico.jpg"
+      ]
+    },
+    {
+      "marca": "heychamp",
       "pasta": "heychamp/2027-01-02_pochete",
       "titulo": "Sentou no aparelho, puxou a blusa e escondeu a pochete",
       "data": "2027-01-02",
